@@ -1,10 +1,5 @@
 ### Olá! Eu sou a Lorena 👋
 
-<!-- - 📚 Me preparando para a área de QA -->
-- 🌱 Me aperfeiçoando a cada dia
-- 👯 Proativa e atenta aos detalhes
-- 😄 Pronouns: ela/dela
-
 <div align="center">
   <a href="https://github.com/LorenaCQ">
   <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=lorenacq&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
